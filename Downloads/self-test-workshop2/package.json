@@ -1,0 +1,23 @@
+{
+  "name": "self-test-workshop2",
+  "private": true,
+  "scripts": {
+    "theme:env": "node scripts/generate-env-theme.mjs",
+    "prebuild": "node scripts/generate-env-theme.mjs",
+    "prestorybook": "npm run build",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "predev": "node scripts/generate-env-theme.mjs",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/tailwind.css -m",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@storybook/builder-vite": "^10.3.4",
+    "@storybook/html-vite": "^10.3.4",
+    "@tailwindcss/cli": "^4.2.2",
+    "culori": "^4.0.2",
+    "dotenv": "^17.4.0",
+    "storybook": "^10.3.4",
+    "tailwindcss": "^4.0.0"
+  }
+}

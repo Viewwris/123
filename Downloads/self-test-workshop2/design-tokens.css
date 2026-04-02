@@ -1,0 +1,62 @@
+/**
+ * Design tokens — aligned with Tailwind CSS v4 default `@theme` (see `tailwindcss/theme.css`).
+ * Brand primitives: blue ramp named 100 (lightest) → 1000 (darkest), aliasing Tailwind’s `blue-*` scale.
+ *
+ * Usage (Tailwind v4):
+ *   @import "tailwindcss";
+ *   @import "./design-tokens.css";
+ *
+ * Utilities: `bg-brand-600`, `text-neutral-700`, `ring-success-500`, etc.
+ */
+
+@theme {
+  /* Brand — primitives (Tailwind blue, OKLCH via default theme) */
+  --color-brand-100: var(--color-blue-100);
+  --color-brand-200: var(--color-blue-200);
+  --color-brand-300: var(--color-blue-300);
+  --color-brand-400: var(--color-blue-400);
+  --color-brand-500: var(--color-blue-500);
+  --color-brand-600: var(--color-blue-600);
+  --color-brand-700: var(--color-blue-700);
+  --color-brand-800: var(--color-blue-800);
+  --color-brand-900: var(--color-blue-900);
+  /* Darkest step in the 100–1000 naming; same chroma as Tailwind `blue-950` */
+  --color-brand-1000: var(--color-blue-950);
+
+  /* Brand — semantic shortcuts (derived from brand primitives) */
+  --color-brand-primary: var(--color-brand-600);
+  --color-brand-primary-hover: var(--color-brand-700);
+  --color-brand-on-primary: var(--color-white);
+
+  /* Neutrals — alias Tailwind `slate` (common default for UI chrome & type) */
+  --color-neutral-50: var(--color-slate-50);
+  --color-neutral-100: var(--color-slate-100);
+  --color-neutral-200: var(--color-slate-200);
+  --color-neutral-300: var(--color-slate-300);
+  --color-neutral-400: var(--color-slate-400);
+  --color-neutral-500: var(--color-slate-500);
+  --color-neutral-600: var(--color-slate-600);
+  --color-neutral-700: var(--color-slate-700);
+  --color-neutral-800: var(--color-slate-800);
+  --color-neutral-900: var(--color-slate-900);
+  --color-neutral-950: var(--color-slate-950);
+
+  /* Semantic — alias Tailwind green / amber / red */
+  --color-success-50: var(--color-green-50);
+  --color-success-100: var(--color-green-100);
+  --color-success-500: var(--color-green-500);
+  --color-success-600: var(--color-green-600);
+  --color-success-700: var(--color-green-700);
+
+  --color-warning-50: var(--color-amber-50);
+  --color-warning-100: var(--color-amber-100);
+  --color-warning-500: var(--color-amber-500);
+  --color-warning-600: var(--color-amber-600);
+  --color-warning-700: var(--color-amber-700);
+
+  --color-error-50: var(--color-red-50);
+  --color-error-100: var(--color-red-100);
+  --color-error-500: var(--color-red-500);
+  --color-error-600: var(--color-red-600);
+  --color-error-700: var(--color-red-700);
+}

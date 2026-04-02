@@ -1,0 +1,91 @@
+.storybook-button {
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border-style: solid;
+  border-width: 1px;
+  border-color: transparent;
+  background: transparent;
+
+  cursor: pointer;
+  user-select: none;
+}
+
+.storybook-button:disabled {
+  cursor: not-allowed;
+}
+
+/* Primary intent */
+.storybook-button[data-intent='primary'][data-state='default'] {
+  background: var(--color-brand-primary);
+  color: var(--color-brand-on-primary);
+  border-width: 0;
+}
+
+.storybook-button[data-intent='primary'][data-state='hover'] {
+  background: var(--color-brand-primary-hover);
+  color: var(--color-brand-on-primary);
+  border-width: 0;
+}
+
+.storybook-button[data-intent='primary'][data-state='pressed'] {
+  background: var(--color-brand-800);
+  color: var(--color-brand-on-primary);
+  border-width: 0;
+}
+
+.storybook-button[data-intent='primary'][data-state='focused'] {
+  background: var(--color-brand-primary);
+  color: var(--color-brand-on-primary);
+  border-width: 2px;
+  border-color: var(--color-brand-primary);
+}
+
+.storybook-button[data-intent='primary'][data-state='disabled'] {
+  background: var(--color-brand-400);
+  color: var(--color-brand-on-primary);
+  border-width: 0;
+  opacity: 0.6;
+}
+
+/* Secondary intent */
+.storybook-button[data-intent='secondary'][data-state='default'] {
+  background: transparent;
+  color: var(--color-brand-primary);
+  border-color: var(--color-brand-primary);
+}
+
+.storybook-button[data-intent='secondary'][data-state='hover'] {
+  background: transparent;
+  color: var(--color-brand-primary-hover);
+  border-color: var(--color-brand-primary-hover);
+}
+
+.storybook-button[data-intent='secondary'][data-state='pressed'] {
+  background: transparent;
+  color: var(--color-brand-800);
+  border-color: var(--color-brand-800);
+}
+
+.storybook-button[data-intent='secondary'][data-state='focused'] {
+  background: var(--color-brand-100);
+  color: var(--color-brand-primary);
+  border-color: var(--color-brand-primary);
+  border-width: 2px;
+}
+
+.storybook-button[data-intent='secondary'][data-state='disabled'] {
+  background: transparent;
+  color: var(--color-brand-500);
+  border-color: var(--color-brand-400);
+  opacity: 0.6;
+}
+
