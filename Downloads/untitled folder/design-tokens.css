@@ -1,0 +1,46 @@
+/**
+ * Design tokens (Tailwind CSS v4 `@theme`)
+ * Brand primitives: `blue` ramp
+ *
+ * Import example (Tailwind v4):
+ *   @import "tailwindcss";
+ *   @import "./design-tokens.css";
+ */
+
+@theme {
+  /* Brand — primitives (Tailwind `blue` scale) */
+  --color-brand-50: var(--color-blue-50);
+  --color-brand-100: var(--color-blue-100);
+  --color-brand-200: var(--color-blue-200);
+  --color-brand-300: var(--color-blue-300);
+  --color-brand-400: var(--color-blue-400);
+  --color-brand-500: var(--color-blue-500);
+  --color-brand-600: var(--color-blue-600);
+  --color-brand-700: var(--color-blue-700);
+  --color-brand-800: var(--color-blue-800);
+  --color-brand-900: var(--color-blue-900);
+  --color-brand-1000: var(--color-blue-950); /* darkest step */
+
+  /* Brand — semantic aliases (built from primitives)
+     Naming hint: these map directly to Tailwind color utilities
+     like `bg-brand-primary`, `text-brand-muted`, etc.
+  */
+  --color-brand-primary: var(--color-brand-600);
+  --color-brand-primary-hover: var(--color-brand-700);
+  --color-brand-primary-pressed: var(--color-brand-800);
+  --color-brand-on-primary: var(--color-white);
+
+  /* Subtle / muted backgrounds */
+  --color-brand-muted: var(--color-brand-50);
+  --color-brand-muted-hover: var(--color-brand-100);
+  --color-brand-on-muted: var(--color-brand-700);
+
+  --color-brand-subtle: var(--color-brand-100);
+  --color-brand-on-subtle: var(--color-brand-800);
+
+  /* Borders and focus ring */
+  --color-brand-border: var(--color-brand-200);
+  --color-brand-border-strong: var(--color-brand-300);
+  --color-brand-ring: var(--color-brand-600);
+}
+
